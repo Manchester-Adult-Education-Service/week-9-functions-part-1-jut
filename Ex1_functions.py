@@ -47,8 +47,9 @@ print("-------------------------------------------\n"
 #
 # Write your code below:
 
-
-
+def display_header():
+    print("=== LIBRARY BOOK LOAN SYSTEM === \n Manchester Central Library")
+display_header()
 
 # -------------------------------------------
 # SWAP COMPUTERS
