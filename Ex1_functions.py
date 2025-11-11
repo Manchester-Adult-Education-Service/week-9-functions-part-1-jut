@@ -1,3 +1,4 @@
+
 # -------------------------------------------
 # Exercise 1: Functions
 # -------------------------------------------
@@ -50,7 +51,9 @@ print("-------------------------------------------\n"
 def display_header():
     print("=== LIBRARY BOOK LOAN SYSTEM === \n Manchester Central Library")
 display_header()
-
+def display_menu():
+    print("1. Record new loan \n  2. View all loans \n 3. Exit")
+display_menu()
 # -------------------------------------------
 # SWAP COMPUTERS
 # -------------------------------------------
@@ -81,6 +84,10 @@ print("-------------------------------------------\n"
 # Test it by calling: display_loan("1984", "George Orwell", "Sarah Smith")
 #
 # Write your code below:
+def display_loan(title, author, borrower):
+    print(f"--- Loan Record ---\n Title: {title}\n Author: {author}\n Borrower: {borrower}\n -------------------")
+display_loan("1984", "George Orwell", "Sarah Smith")
+
 
 
 
