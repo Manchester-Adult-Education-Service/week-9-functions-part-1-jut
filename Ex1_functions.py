@@ -126,8 +126,26 @@ print("-------------------------------------------\n"
 # Test by calling all four functions, storing results, and printing the dictionary.
 #
 # Write your code below:
+def get_book_title():
+    book_title = input("Enter book title: ")
+    return(book_title)
+print(get_book_title())
+def get_book_author():
+    book_author = input("Enter book author: ") 
+    return(book_author)
+print(get_book_author())   
+def get_borrower_name():
+    borower_name = input("Enter borrower's name: ") 
+    return(borower_name)
+print(get_borrower_name())
+def create_loan_record(title, author, borrower):
+    return{f"title":title, "author":author, "borrower":borrower}
 
+book_title = get_book_title()
+book_author = get_book_author()
+book_borrower = get_borrower_name()
 
+print(create_loan_record(book_title, book_author, book_borrower))
 
 
 # -------------------------------------------
